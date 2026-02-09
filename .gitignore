@@ -1,0 +1,7 @@
+typesense-data
+node_modules
+typesense-data
+*.sh
+README.md
+.env
+.env.production

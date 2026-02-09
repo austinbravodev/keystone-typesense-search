@@ -1,0 +1,12 @@
+NODE_ENV=development
+
+# TYPESENSE_CLUSTER can be host if no cluster
+TYPESENSE_CLUSTER=localhost
+TYPESENSE_PORT=8108
+TYPESENSE_PROTOCOL=http
+TYPESENSE_ADMIN_API_KEY=xyz
+
+IMAGES_URL=http://localhost:5555/images/
+API_URL=http://localhost:5555/api/graphql
+LISTS=Post,Region,Show,Journalist,Topic
+KEYSTONE_API_KEY=topsecret
